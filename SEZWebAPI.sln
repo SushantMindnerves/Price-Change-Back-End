@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1622
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SEZWebAPI", "SEZWebAPI\SEZWebAPI.csproj", "{C9FE3EDE-5298-4682-B846-FF2D855126A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SavvSAPConnector", "SavvSAPConnector\SavvSAPConnector.csproj", "{0264F6DF-AC3F-4DC3-B3D9-F42CB192AA26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SavWFStagingPost", "SavWFStagingPost\SavWFStagingPost.csproj", "{B32ACD11-B6B3-462C-B5BD-BCC32DDF6AB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonLibrary", "CommonLibrary\CommonLibrary.csproj", "{2C998131-2E27-4D50-BECB-FA4082388607}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9FE3EDE-5298-4682-B846-FF2D855126A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9FE3EDE-5298-4682-B846-FF2D855126A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9FE3EDE-5298-4682-B846-FF2D855126A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9FE3EDE-5298-4682-B846-FF2D855126A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0264F6DF-AC3F-4DC3-B3D9-F42CB192AA26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0264F6DF-AC3F-4DC3-B3D9-F42CB192AA26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0264F6DF-AC3F-4DC3-B3D9-F42CB192AA26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0264F6DF-AC3F-4DC3-B3D9-F42CB192AA26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B32ACD11-B6B3-462C-B5BD-BCC32DDF6AB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B32ACD11-B6B3-462C-B5BD-BCC32DDF6AB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B32ACD11-B6B3-462C-B5BD-BCC32DDF6AB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B32ACD11-B6B3-462C-B5BD-BCC32DDF6AB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C998131-2E27-4D50-BECB-FA4082388607}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C998131-2E27-4D50-BECB-FA4082388607}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C998131-2E27-4D50-BECB-FA4082388607}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C998131-2E27-4D50-BECB-FA4082388607}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C3F65E8-70DA-4BB1-9E30-A45752D8B7BF}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 5
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://selpunnettfs01:8080/tfs/suzlon_webservices
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = SEZWebAPI\\SEZWebAPI.csproj
+		SccProjectName1 = SEZWebAPI
+		SccLocalPath1 = SEZWebAPI
+		SccProjectUniqueName2 = SavvSAPConnector\\SavvSAPConnector.csproj
+		SccProjectName2 = SavvSAPConnector
+		SccLocalPath2 = SavvSAPConnector
+		SccProjectUniqueName3 = SavWFStagingPost\\SavWFStagingPost.csproj
+		SccProjectName3 = SavWFStagingPost
+		SccLocalPath3 = SavWFStagingPost
+		SccProjectUniqueName4 = CommonLibrary\\CommonLibrary.csproj
+		SccProjectName4 = CommonLibrary
+		SccLocalPath4 = CommonLibrary
+	EndGlobalSection
+EndGlobal
